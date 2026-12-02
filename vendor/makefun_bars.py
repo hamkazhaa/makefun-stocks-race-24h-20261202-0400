@@ -100,7 +100,7 @@ class Holding:
         self.cost = cost
 
     def __repr__(self):
-        return f"Holding(qty={qty}, cost={cost})"
+        return f"Holding(qty={self.qty}, cost={self.cost})"
 
 
 class BarsState:
